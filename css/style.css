@@ -1,0 +1,103 @@
+/* Controla a altura do carrossel para não ocupar a tela inteira de forma desproporcional */
+.carousel-img {
+    height: 450px;
+    object-fit: cover; /* Corta a imagem proporcionalmente sem achatar */
+}
+
+/* Padroniza a altura das imagens dos cards */
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Exemplo de personalização de cor primária (Bordô Católico) */
+.btn-primary {
+    background-color: #ffc400;
+    border-color: #ffffff;
+}
+
+.btn-primary:hover {
+    background-color: #ffc400;
+    border-color: #000000;
+}
+
+.navbar-brand img {
+    max-height: 40px; /* Garante que a altura da imagem respeite a barra */
+    width: auto;      /* Mantém a proporção original da imagem */
+    object-fit: contain;
+}
+
+/* Textos gerais, parágrafos e descrições em Lora */
+body, p, .card-text, .lead, .form-control {
+    font-family: 'Lora', serif;
+    font-size: 1.1rem;
+}
+
+/* Todos os títulos, subtítulos e elementos de destaque em Cinzel */
+h1, h2, h3, h4, h6, .card-title, .carousel-caption {
+    font-family: 'Cinzel', serif;
+    font-weight: 700;
+    font-size: 1.45rem;
+}
+
+/* --- NAVBAR PERSONALIZADA --- */
+
+/* Fundo da Navbar em Dourado Envelhecido */
+.navbar-custom {
+    background-color: #ffc400 !important;
+}
+
+/* Título-texto da Navbar em Preto e fonte Cinzel */
+.titulo-navbar {
+    font-family: 'Cinzel', serif;
+    color: #212529 !important;
+    font-weight: 700;
+    font-size: 1.45rem;
+}
+
+/* --- ESTILIZAÇÃO DA BARRA DE PESQUISA NA NAVBAR --- */
+
+/* Campo de texto com o mesmo fundo da navbar e borda escura */
+.input-pesquisa-custom {
+    background-color: #ffc400b0 !important;
+    border: 1.5px solid #212529;
+    color: #212529 !important;
+    font-weight: 600;
+}
+
+/* Cor do texto de dica ("Pesquisar na doutrina...") para garantir leitura */
+.input-pesquisa-custom::placeholder {
+    color: #212529 !important;
+    opacity: 1; /* Remove a transparência padrão do navegador */
+}
+
+/* Efeito ao clicar no campo para digitar */
+.input-pesquisa-custom:focus {
+    background-color: #ffc400b0 !important; /* Leve clareamento para indicar foco */
+    border-color: #212529;
+    box-shadow: 0 0 0 0.2rem rgba(33, 37, 41, 0.2);
+}
+
+/* Botão Buscar com o mesmo fundo da navbar e texto escuro */
+.btn-buscar-custom {
+    background-color: #ffc400b0;
+    border: 1.5px solid #212529;
+    color: #212529;
+    font-family: 'Cinzel', serif;
+    font-weight: 700;
+    transition: all 0.2s ease-in-out;
+}
+
+/* Efeito ao passar o mouse sobre o botão (inverte as cores para dar feedback visual) */
+.btn-buscar-custom:hover {
+    background-color: #212529;
+    border-color: #212529;
+    color: #ffc400b0;
+}
+
+h5, footer p {
+    font-family: 'Lora';
+    font-weight: normal;
+    font-size: 1rem;
+}
+
